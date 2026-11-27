@@ -1,0 +1,407 @@
+{
+  "description": "Paraphrase pairs that SHOULD hit the cache and near-miss pairs that must NOT (different answer in the corpus). Used by rag_platform.evaluation.tune_threshold.",
+  "hit_pairs": [
+    {
+      "a": "What should I do on my first day at Acme?",
+      "b": "Can you walk me through my first day steps at Acme?"
+    },
+    {
+      "a": "How do I collect my laptop?",
+      "b": "Where do I go to get my work laptop on day 1?"
+    },
+    {
+      "a": "When do I need to finish the compliance training?",
+      "b": "What is the deadline for completing the mandatory compliance course?"
+    },
+    {
+      "a": "Who should I meet in my first week?",
+      "b": "Am I supposed to schedule a 1:1 with my manager right away?"
+    },
+    {
+      "a": "Acme password requirements",
+      "b": "What are the company password policy rules?"
+    },
+    {
+      "a": "How often do passwords rotate at Acme?",
+      "b": "Frequency of password rotations required"
+    },
+    {
+      "a": "How much PTO do full time employees get each year?",
+      "b": "Annual paid time off allowance for permanent staff"
+    },
+    {
+      "a": "Number of public holidays Acme gives",
+      "b": "How many paid public holidays do we have per year?"
+    },
+    {
+      "a": "Can I carry over unused PTO days?",
+      "b": "What is the rollover policy for unused vacation days?"
+    },
+    {
+      "a": "How many days PTO can I roll into next year?",
+      "b": "Maximum carryover of vacation days across calendar year"
+    },
+    {
+      "a": "What is the sick leave policy?",
+      "b": "Do I have unlimited sick time and when should I report it?"
+    },
+    {
+      "a": "How do I report an absence on Workday?",
+      "b": "Process for calling in sick via the HR system"
+    },
+    {
+      "a": "Parental leave duration for primary caregiver",
+      "b": "How many weeks paid maternity/paternity leave for the main carer?"
+    },
+    {
+      "a": "Secondary caregiver parental leave length",
+      "b": "Paid weeks off for the non-primary parent when a baby is born"
+    },
+    {
+      "a": "Deadline for submitting travel expenses in Expensify",
+      "b": "Within how many days after a trip must receipts be filed?"
+    },
+    {
+      "a": "Domestic travel per-diem meal reimbursement cap",
+      "b": "How much can I spend per day on meals for US travel?"
+    },
+    {
+      "a": "International meals daily reimbursement limit",
+      "b": "Per-diem food allowance for trips outside the US"
+    },
+    {
+      "a": "When is a manager-visible receipt required?",
+      "b": "Which expense receipts need my manager to see an image?"
+    },
+    {
+      "a": "Can I use the corporate card for groceries?",
+      "b": "Are personal purchases allowed on the company Amex?"
+    },
+    {
+      "a": "What happens if I violate the expense card policy?",
+      "b": "Consequences of misuse of the corporate credit card"
+    },
+    {
+      "a": "Reset my Widget Pro password steps",
+      "b": "How do I do a password reset for Widget Pro?"
+    },
+    {
+      "a": "Forgotten password Widget Pro link validity",
+      "b": "For how many hours does the password reset email link work?"
+    },
+    {
+      "a": "SSO password reset Widget Pro",
+      "b": "I use Okta to log in; how do I change my Widget Pro password?"
+    },
+    {
+      "a": "Free tier Widget Pro dashboard limit",
+      "b": "Maximum number of dashboards allowed on the free plan"
+    },
+    {
+      "a": "Widget Pro free events per month",
+      "b": "How many events can I ingest on the Widget Pro free tier?"
+    },
+    {
+      "a": "Widget Pro ingestion methods",
+      "b": "What ways can I send data into Widget Pro?"
+    },
+    {
+      "a": "Can Widget Pro pull from Snowflake?",
+      "b": "Does Widget Pro connect to Snowflake natively?"
+    },
+    {
+      "a": "List the four Widget Pro user roles",
+      "b": "What permission levels does Widget Pro have?"
+    },
+    {
+      "a": "What can a Viewer do on Widget Pro?",
+      "b": "Capabilities of the Viewer role"
+    },
+    {
+      "a": "Editor role permissions in Widget Pro",
+      "b": "Is an Editor able to invite people to the workspace?"
+    },
+    {
+      "a": "Difference between Admin and Owner in Widget Pro",
+      "b": "What can an Owner do that an Admin cannot on Widget Pro?"
+    },
+    {
+      "a": "Workspace deletion role requirement",
+      "b": "Which user role on Widget Pro is needed to delete an entire workspace?"
+    },
+    {
+      "a": "Widget Pro billing change access",
+      "b": "Who can update billing settings on a Widget Pro workspace?"
+    },
+    {
+      "a": "Transfer Widget Pro workspace ownership",
+      "b": "Process to change the Owner of a Widget Pro workspace"
+    },
+    {
+      "a": "Install the Gizmo SDK",
+      "b": "Where do I find and how do I install the acme-gizmo Python package?"
+    },
+    {
+      "a": "Supported Python versions for Gizmo",
+      "b": "What releases of Python are compatible with the Gizmo SDK?"
+    },
+    {
+      "a": "Gizmo SDK region initialization",
+      "b": "Instantiate the Gizmo client with an API key and region"
+    },
+    {
+      "a": "Gizmo batch size limit",
+      "b": "Maximum items per gizmo.batch() call"
+    },
+    {
+      "a": "Widget Pro free tier rate limit requests per minute",
+      "b": "Free Gizmo API calls allowed every 60 seconds"
+    },
+    {
+      "a": "Paid Gizmo API rate limit per minute",
+      "b": "Pro plan requests/minute quota"
+    },
+    {
+      "a": "What to do on an HTTP 429 from Gizmo API",
+      "b": "Retry handling after Too Many Requests from the SDK"
+    },
+    {
+      "a": "Acme data classification levels and their meanings",
+      "b": "Explain PUBLIC vs INTERNAL vs CONFIDENTIAL vs RESTRICTED"
+    },
+    {
+      "a": "Salary document classification label",
+      "b": "What tier should spreadsheets containing pay data have?"
+    },
+    {
+      "a": "Who is allowed to see salary information at Acme?",
+      "b": "List of roles with access to CONFIDENTIAL compensation docs"
+    },
+    {
+      "a": "Full-disk encryption requirement on laptops",
+      "b": "Are company laptops required to run BitLocker or FileVault?"
+    },
+    {
+      "a": "Auto-lock inactivity timeout company policy",
+      "b": "After how many minutes idle must the screen lock automatically?"
+    },
+    {
+      "a": "Lost laptop reporting contact",
+      "b": "If my Acme laptop is stolen who do I notify and when?"
+    },
+    {
+      "a": "Remote wipe triggers Acme MDM",
+      "b": "When does the MDM automatically wipe a enrolled Mac/PC?"
+    },
+    {
+      "a": "Acme severity definitions SEV1 SEV2 SEV3",
+      "b": "What does each incident severity level mean at Acme?"
+    },
+    {
+      "a": "SEV1 incident response steps at Acme",
+      "b": "Walk me through what to do during a customer-facing outage"
+    }
+  ],
+  "miss_pairs": [
+    {
+      "a": "What is the refund policy in the EU?",
+      "b": "What is the refund policy in the US?"
+    },
+    {
+      "a": "How long is primary caregiver parental leave?",
+      "b": "How long is secondary caregiver parental leave?"
+    },
+    {
+      "a": "What is the daily meal limit for domestic travel?",
+      "b": "What is the daily meal limit for international travel?"
+    },
+    {
+      "a": "What is the hotel cap in standard cities?",
+      "b": "What is the hotel cap in high-cost cities?"
+    },
+    {
+      "a": "How many sick days do hourly employees get?",
+      "b": "How many sick days do salaried employees get?"
+    },
+    {
+      "a": "What is the Gizmo rate limit on the free tier?",
+      "b": "What is the Gizmo rate limit on the Pro tier?"
+    },
+    {
+      "a": "How long is raw data kept on the Team plan?",
+      "b": "How long is raw data kept on the Enterprise plan?"
+    },
+    {
+      "a": "How do I reset my Widget Pro password?",
+      "b": "How do I reset my Acme SSO password?"
+    },
+    {
+      "a": "What can an Admin do in Widget Pro?",
+      "b": "What can an Editor do in Widget Pro?"
+    },
+    {
+      "a": "Who can delete a Widget Pro workspace?",
+      "b": "Who can invite users to a Widget Pro workspace?"
+    },
+    {
+      "a": "What does SEV1 mean?",
+      "b": "What does SEV2 mean?"
+    },
+    {
+      "a": "What does SEV3 mean?",
+      "b": "What does SEV4 mean?"
+    },
+    {
+      "a": "How many approvals does a normal PR need?",
+      "b": "How many approvals does a billing code PR need?"
+    },
+    {
+      "a": "How much is the primary on-call stipend?",
+      "b": "How much is the secondary on-call stipend?"
+    },
+    {
+      "a": "Who approves purchases between 5,000 and 50,000 dollars?",
+      "b": "Who approves purchases over 50,000 dollars?"
+    },
+    {
+      "a": "What are payment terms for regular vendors?",
+      "b": "What are payment terms for small business vendors?"
+    },
+    {
+      "a": "What is the response time for Priority 1 IT tickets?",
+      "b": "What is the response time for Priority 3 IT tickets?"
+    },
+    {
+      "a": "What is the support response time on the Team plan?",
+      "b": "What is the support response time on the Enterprise plan?"
+    },
+    {
+      "a": "What service credit applies below 99.95% uptime?",
+      "b": "What service credit applies below 99.0% uptime?"
+    },
+    {
+      "a": "How long does a full vendor security review take?",
+      "b": "How long does a lightweight vendor security review take?"
+    },
+    {
+      "a": "When are performance reviews held?",
+      "b": "When are promotions decided?"
+    },
+    {
+      "a": "How long can I work from another country?",
+      "b": "How many days a week must I be in the office?"
+    },
+    {
+      "a": "How many PTO days do full-time employees get?",
+      "b": "How many PTO days can roll over?"
+    },
+    {
+      "a": "When must rolled-over PTO be used?",
+      "b": "When must sick days be reported?"
+    },
+    {
+      "a": "How much is the home office stipend?",
+      "b": "How much is the monthly internet allowance?"
+    },
+    {
+      "a": "How much is the wellness stipend?",
+      "b": "How much is the learning budget?"
+    },
+    {
+      "a": "What is the Widget Pro Team plan price?",
+      "b": "What is the Widget Pro Enterprise plan price?"
+    },
+    {
+      "a": "What does the Free plan include?",
+      "b": "What does the Team plan include?"
+    },
+    {
+      "a": "How often does the Snowflake connector sync on Team?",
+      "b": "How often does the Snowflake connector sync on Enterprise?"
+    },
+    {
+      "a": "How often do dashboards refresh by default?",
+      "b": "How often do dashboards refresh on Enterprise?"
+    },
+    {
+      "a": "What happens after 5 failed Acme login attempts?",
+      "b": "What happens after 10 failed Widget Pro login attempts?"
+    },
+    {
+      "a": "How long is a Widget Pro reset link valid?",
+      "b": "How long is an MFA bypass code valid?"
+    },
+    {
+      "a": "When does the VPN disconnect?",
+      "b": "When does the laptop auto-lock?"
+    },
+    {
+      "a": "When is a lost laptop remotely wiped?",
+      "b": "When must a lost laptop be reported?"
+    },
+    {
+      "a": "How long until access is removed after a team change?",
+      "b": "How long until access is removed after leaving the company?"
+    },
+    {
+      "a": "How fast must the primary on-call acknowledge a page?",
+      "b": "When does a page escalate to the engineering manager?"
+    },
+    {
+      "a": "When is a postmortem due for SEV1?",
+      "b": "When must SEV1 postmortem action items be completed?"
+    },
+    {
+      "a": "How long is the old API version supported?",
+      "b": "How much notice is given before an endpoint is removed?"
+    },
+    {
+      "a": "What canary percentage is used first?",
+      "b": "What error-rate increase triggers a rollback?"
+    },
+    {
+      "a": "How long does a US refund take to arrive?",
+      "b": "How long does an EU refund take to arrive?"
+    },
+    {
+      "a": "What is the refund window for US customers?",
+      "b": "What is the refund window for EU customers?"
+    },
+    {
+      "a": "How much does the 401k match?",
+      "b": "How much does Acme pay toward the Plus medical plan premium?"
+    },
+    {
+      "a": "When is open enrollment?",
+      "b": "When are salary increases effective?"
+    },
+    {
+      "a": "How many EAP sessions are free?",
+      "b": "How many paid learning days are allowed?"
+    },
+    {
+      "a": "What is the overtime rate on weekdays for hourly staff?",
+      "b": "What is the overtime rate on public holidays for hourly staff?"
+    },
+    {
+      "a": "What is the gift declaration threshold?",
+      "b": "What is the receipt threshold for expenses?"
+    },
+    {
+      "a": "Where do I pick up my laptop on day one?",
+      "b": "Where do I return my laptop when I leave?"
+    },
+    {
+      "a": "How long is the probation period?",
+      "b": "How long is a performance improvement plan?"
+    },
+    {
+      "a": "Which Python versions does Gizmo support?",
+      "b": "What is the Gizmo batch size limit?"
+    },
+    {
+      "a": "Where is Widget Pro hosted in the US?",
+      "b": "Where is Widget Pro hosted in the EU?"
+    }
+  ]
+}

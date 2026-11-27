@@ -1,0 +1,402 @@
+[
+  {
+    "query": "How many public holidays do we get?",
+    "label": "simple"
+  },
+  {
+    "query": "When does PTO accrual start?",
+    "label": "simple"
+  },
+  {
+    "query": "What is the deadline for using rolled-over PTO days?",
+    "label": "simple"
+  },
+  {
+    "query": "How much notice do I need for a 2-day absence?",
+    "label": "simple"
+  },
+  {
+    "query": "How many paid sick days do hourly employees get?",
+    "label": "simple"
+  },
+  {
+    "query": "When is a doctor's note required for sick leave?",
+    "label": "simple"
+  },
+  {
+    "query": "How long is secondary caregiver parental leave?",
+    "label": "simple"
+  },
+  {
+    "query": "Where are the lactation rooms?",
+    "label": "simple"
+  },
+  {
+    "query": "What is the home office stipend for remote employees?",
+    "label": "simple"
+  },
+  {
+    "query": "How long can I work from another country?",
+    "label": "simple"
+  },
+  {
+    "query": "What are core collaboration hours?",
+    "label": "simple"
+  },
+  {
+    "query": "What is the hotel cap in New York?",
+    "label": "simple"
+  },
+  {
+    "query": "Which travel portal do we use to book flights?",
+    "label": "simple"
+  },
+  {
+    "query": "When are reimbursements paid?",
+    "label": "simple"
+  },
+  {
+    "query": "How do I report a lost corporate card?",
+    "label": "simple"
+  },
+  {
+    "query": "When is open enrollment?",
+    "label": "simple"
+  },
+  {
+    "query": "How many free EAP counseling sessions are there?",
+    "label": "simple"
+  },
+  {
+    "query": "When are performance reviews held?",
+    "label": "simple"
+  },
+  {
+    "query": "How long is a performance improvement plan?",
+    "label": "simple"
+  },
+  {
+    "query": "How many paid learning days do I get?",
+    "label": "simple"
+  },
+  {
+    "query": "What is the gift declaration threshold?",
+    "label": "simple"
+  },
+  {
+    "query": "How long is the probation period?",
+    "label": "simple"
+  },
+  {
+    "query": "Where are badge photos taken?",
+    "label": "simple"
+  },
+  {
+    "query": "How many failed logins before my account locks?",
+    "label": "simple"
+  },
+  {
+    "query": "What password manager is approved?",
+    "label": "simple"
+  },
+  {
+    "query": "Where do I reset my SSO password?",
+    "label": "simple"
+  },
+  {
+    "query": "How many YubiKeys does IT provide?",
+    "label": "simple"
+  },
+  {
+    "query": "How long is an MFA bypass code valid?",
+    "label": "simple"
+  },
+  {
+    "query": "How often are laptops refreshed?",
+    "label": "simple"
+  },
+  {
+    "query": "Is the VPN needed for Slack?",
+    "label": "simple"
+  },
+  {
+    "query": "How long does catalog software take to install?",
+    "label": "simple"
+  },
+  {
+    "query": "What is the IT helpdesk phone extension?",
+    "label": "simple"
+  },
+  {
+    "query": "What are the helpdesk hours?",
+    "label": "simple"
+  },
+  {
+    "query": "What counts as RESTRICTED data?",
+    "label": "simple"
+  },
+  {
+    "query": "Where do I report a phishing email?",
+    "label": "simple"
+  },
+  {
+    "query": "How often are access reviews done?",
+    "label": "simple"
+  },
+  {
+    "query": "How long can privileged access be granted for?",
+    "label": "simple"
+  },
+  {
+    "query": "How long does a lightweight vendor review take?",
+    "label": "simple"
+  },
+  {
+    "query": "Within how many hours must GDPR breaches be reported?",
+    "label": "simple"
+  },
+  {
+    "query": "What does SEV4 mean?",
+    "label": "simple"
+  },
+  {
+    "query": "How often are incident updates posted?",
+    "label": "simple"
+  },
+  {
+    "query": "How fast must the on-call primary acknowledge a page?",
+    "label": "simple"
+  },
+  {
+    "query": "How many changed lines should trigger splitting a PR?",
+    "label": "simple"
+  },
+  {
+    "query": "When is the deployment freeze?",
+    "label": "simple"
+  },
+  {
+    "query": "What is the Widget Pro EU region?",
+    "label": "simple"
+  },
+  {
+    "query": "How often do dashboards refresh by default?",
+    "label": "simple"
+  },
+  {
+    "query": "What does the Snowflake connector sync interval on Team?",
+    "label": "simple"
+  },
+  {
+    "query": "Which header contains the webhook signature?",
+    "label": "simple"
+  },
+  {
+    "query": "How do I install the Gizmo SDK?",
+    "label": "simple"
+  },
+  {
+    "query": "What environment variable holds the Gizmo API key?",
+    "label": "simple"
+  },
+  {
+    "query": "What is the batch size limit in Gizmo?",
+    "label": "simple"
+  },
+  {
+    "query": "How much do extra events cost on Team?",
+    "label": "simple"
+  },
+  {
+    "query": "When are inactive free workspaces archived?",
+    "label": "simple"
+  },
+  {
+    "query": "What languages does support cover?",
+    "label": "simple"
+  },
+  {
+    "query": "What are the payment days for vendor invoices?",
+    "label": "simple"
+  },
+  {
+    "query": "Where do vendors send invoices?",
+    "label": "simple"
+  },
+  {
+    "query": "When does the office open on weekdays?",
+    "label": "simple"
+  },
+  {
+    "query": "How long until an unchecked meeting room is released?",
+    "label": "simple"
+  },
+  {
+    "query": "Compare the Team and Enterprise plans for a company that needs audit logs and faster Snowflake syncs.",
+    "label": "complex"
+  },
+  {
+    "query": "Why does Acme require hardware keys for administrators but allow Okta Verify for others?",
+    "label": "complex"
+  },
+  {
+    "query": "What is the difference between a SEV2 and a SEV3, and how does the follow-up process differ?",
+    "label": "complex"
+  },
+  {
+    "query": "If an hourly employee works on Christmas Day, how are they paid and do they need approval?",
+    "label": "complex"
+  },
+  {
+    "query": "Explain how the travel rules apply to a 10-hour flight to London with a 3-night stay.",
+    "label": "complex"
+  },
+  {
+    "query": "Should we refund an EU customer who cancels their annual plan after 20 days, and how much?",
+    "label": "complex"
+  },
+  {
+    "query": "How does the deployment freeze interact with an urgent production fix on a Friday evening?",
+    "label": "complex"
+  },
+  {
+    "query": "Summarize the security obligations of an employee from onboarding to offboarding.",
+    "label": "complex"
+  },
+  {
+    "query": "Compare the response times of the IT helpdesk with customer support for Enterprise P1 issues.",
+    "label": "complex"
+  },
+  {
+    "query": "Why are SMS codes considered unsafe and what are the alternatives?",
+    "label": "complex"
+  },
+  {
+    "query": "Walk me through requesting parental leave and returning to work.",
+    "label": "complex"
+  },
+  {
+    "query": "What are the pros and cons of annual versus monthly billing on Widget Pro Team?",
+    "label": "complex"
+  },
+  {
+    "query": "If a vendor only needs INTERNAL data, how does its review differ from one handling contracts?",
+    "label": "complex"
+  },
+  {
+    "query": "Explain what happens to a customer's data from workspace deletion through backup purging.",
+    "label": "complex"
+  },
+  {
+    "query": "How do PTO and sick leave rules interact if I get sick during my vacation?",
+    "label": "complex"
+  },
+  {
+    "query": "What would happen if I split a $60,000 software purchase into two orders?",
+    "label": "complex"
+  },
+  {
+    "query": "Compare the on-call escalation path with the incident commander responsibilities.",
+    "label": "complex"
+  },
+  {
+    "query": "Explain why Dependabot patch updates can skip review but minor updates cannot.",
+    "label": "complex"
+  },
+  {
+    "query": "How should a new remote hire in Germany get their laptop, equipment and VPN access set up?",
+    "label": "complex"
+  },
+  {
+    "query": "If our uptime was 99.5% and maintenance was announced 48 hours ahead, are we owed a credit?",
+    "label": "complex"
+  },
+  {
+    "query": "Evaluate whether a contractor can access Jenkins after their contract ends and why.",
+    "label": "complex"
+  },
+  {
+    "query": "Describe the relationship between data classification levels and who can see salary data.",
+    "label": "complex"
+  },
+  {
+    "query": "What is the impact of exceeding the Gizmo rate limit on a batch job, and how should we handle it?",
+    "label": "complex"
+  },
+  {
+    "query": "How do the approval rules for learning purchases differ from general purchase approvals?",
+    "label": "complex"
+  },
+  {
+    "query": "If I'm rated Below Expectations in April, what happens next and can I still be promoted that year?",
+    "label": "complex"
+  },
+  {
+    "query": "Compare the refund timelines for a US monthly subscriber and an EU annual subscriber.",
+    "label": "complex"
+  },
+  {
+    "query": "Explain how webhooks are secured and what happens when our endpoint is down.",
+    "label": "complex"
+  },
+  {
+    "query": "Which is better for an analytics team with 3 users and 2 million events a month: Free or Team?",
+    "label": "complex"
+  },
+  {
+    "query": "Give an overview of how access is granted, reviewed and removed over an employee's lifecycle.",
+    "label": "complex"
+  },
+  {
+    "query": "How does Acme's API versioning policy protect customers from breaking changes?",
+    "label": "complex"
+  },
+  {
+    "query": "What are the trade-offs between working fully remote and hybrid at Acme?",
+    "label": "complex"
+  },
+  {
+    "query": "If a laptop is lost while traveling abroad, what steps are required and which teams get involved?",
+    "label": "complex"
+  },
+  {
+    "query": "Explain the difference between short-term disability and regular sick leave.",
+    "label": "complex"
+  },
+  {
+    "query": "How should I handle a vendor gift worth $150 and a family member who works for that vendor?",
+    "label": "complex"
+  },
+  {
+    "query": "Compare overtime compensation with time off in lieu after a weekend incident.",
+    "label": "complex"
+  },
+  {
+    "query": "What happens if an expense is submitted 45 days after the trip and another after 70 days?",
+    "label": "complex"
+  },
+  {
+    "query": "Why does the canary strategy use multiple stages instead of deploying to everyone at once?",
+    "label": "complex"
+  },
+  {
+    "query": "Analyze which documents a new HR Business Partner may access and under what conditions.",
+    "label": "complex"
+  },
+  {
+    "query": "If our team spends $4,000 on software from a new vendor, which approvals and reviews apply?",
+    "label": "complex"
+  },
+  {
+    "query": "Explain the steps from detecting a PII breach to notifying regulators under GDPR.",
+    "label": "complex"
+  },
+  {
+    "query": "Can an Editor configure a Slack integration, and if not, who can and why?",
+    "label": "complex"
+  },
+  {
+    "query": "Summarize the differences between the US and EU Widget Pro regions and data residency rules.",
+    "label": "complex"
+  }
+]

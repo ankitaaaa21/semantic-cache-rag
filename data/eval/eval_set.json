@@ -1,0 +1,728 @@
+[
+  {
+    "id": "q01",
+    "question": "How many days of paid time off do full-time employees get per year?",
+    "reference_answer": "Full-time employees receive 20 days of PTO per year, plus 10 public holidays.",
+    "source_doc_ids": [
+      "handbook/time-off"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What is the annual PTO allowance for full-time staff?"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "How many unused PTO days can roll over to the next year?",
+    "reference_answer": "Up to 5 unused PTO days can roll over, and they must be used by March 31.",
+    "source_doc_ids": [
+      "handbook/time-off"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What's the maximum number of vacation days I can carry over into next year?"
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "By what time must I report a sick day?",
+    "reference_answer": "Sick absences must be reported in Workday by 10:00 a.m. local time on the day of absence, and you should also tell your manager.",
+    "source_doc_ids": [
+      "handbook/sick-leave"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What is the deadline for reporting a sick absence on the day itself?"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "How long is parental leave for the primary caregiver?",
+    "reference_answer": "16 weeks of fully paid parental leave.",
+    "source_doc_ids": [
+      "handbook/parental-leave"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How many weeks of paid leave does the primary caregiver get after a birth or adoption?"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "How many days per week are hybrid employees expected in the office?",
+    "reference_answer": "2 days per week, on team-chosen anchor days.",
+    "source_doc_ids": [
+      "handbook/remote-work"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How often do hybrid workers need to come into the office each week?"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "What is the daily meal reimbursement limit for international travel?",
+    "reference_answer": "$120 per day for international travel.",
+    "source_doc_ids": [
+      "handbook/travel-expenses"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How much can I expense for meals per day on an international trip?"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "Within how many days must travel expenses be submitted?",
+    "reference_answer": "Within 30 days of the end of the trip; expenses submitted after 60 days are not reimbursed.",
+    "source_doc_ids": [
+      "handbook/travel-expenses"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What is the deadline for filing travel expenses after a trip?"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "What is the default monthly limit on a corporate card?",
+    "reference_answer": "$5,000 per month.",
+    "source_doc_ids": [
+      "handbook/corporate-card"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What's the standard monthly spending cap on an Acme corporate credit card?"
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "How much is the monthly wellness stipend?",
+    "reference_answer": "$50 per month, claimed through Expensify.",
+    "source_doc_ids": [
+      "handbook/benefits"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What amount does Acme give each month for wellness expenses?"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "How much does the 401(k) plan match?",
+    "reference_answer": "Acme matches 100% of contributions up to 4% of salary, and the match vests immediately.",
+    "source_doc_ids": [
+      "handbook/benefits"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What is the company's 401k matching contribution?"
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "What is the annual learning budget per employee?",
+    "reference_answer": "$1,500 per year for courses, books, certifications and conferences.",
+    "source_doc_ids": [
+      "handbook/learning-budget"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How much money does each employee get every year for learning and development?"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "What is the minimum password length for Acme accounts?",
+    "reference_answer": "At least 14 characters, including a capital letter, a number and a symbol.",
+    "source_doc_ids": [
+      "it/password-policy"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How long does an Acme account password have to be?"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "How often do Acme passwords have to be rotated?",
+    "reference_answer": "Every 90 days.",
+    "source_doc_ids": [
+      "it/password-policy"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How frequently must I change my Acme password?"
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "Which MFA methods are approved at Acme?",
+    "reference_answer": "Okta Verify and hardware security keys (YubiKey); SMS codes are not allowed.",
+    "source_doc_ids": [
+      "it/mfa"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What multi-factor authentication options am I allowed to use?"
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "How quickly must I report a lost laptop?",
+    "reference_answer": "Within 1 hour, to security@acme.example.",
+    "source_doc_ids": [
+      "it/laptop-security",
+      "security/incident-reporting"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "If my work laptop is stolen, how soon do I have to notify security?"
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "After how many minutes of inactivity do company laptops auto-lock?",
+    "reference_answer": "After 5 minutes of inactivity.",
+    "source_doc_ids": [
+      "it/laptop-security"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What's the idle timeout before a company laptop locks itself?"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "How long does a VPN session last before re-authentication?",
+    "reference_answer": "12 hours; then it must be re-authenticated with MFA.",
+    "source_doc_ids": [
+      "it/vpn"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "After how many hours does the GlobalProtect VPN disconnect?"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What is the response time for a Priority 2 IT helpdesk ticket?",
+    "reference_answer": "Within 1 hour.",
+    "source_doc_ids": [
+      "it/helpdesk"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How fast does the IT helpdesk respond when one person is fully blocked?"
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "What data classification levels does Acme use?",
+    "reference_answer": "PUBLIC, INTERNAL, CONFIDENTIAL and RESTRICTED.",
+    "source_doc_ids": [
+      "security/data-classification"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "Which four data classification tiers exist at Acme?"
+    ]
+  },
+  {
+    "id": "q20",
+    "question": "Who can access documents that contain salaries?",
+    "reference_answer": "Only the employee, their manager, the HR Business Partner, the CFO and the CEO; such documents are CONFIDENTIAL.",
+    "source_doc_ids": [
+      "security/data-classification"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "Which people are allowed to view salary documents?"
+    ]
+  },
+  {
+    "id": "q21",
+    "question": "What does SEV2 mean?",
+    "reference_answer": "A major feature degraded for more than 10% of users.",
+    "source_doc_ids": [
+      "engineering/incident-response"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How is a SEV2 incident defined?"
+    ]
+  },
+  {
+    "id": "q22",
+    "question": "How many approvals does a normal pull request need?",
+    "reference_answer": "At least 1 approval from someone other than the author.",
+    "source_doc_ids": [
+      "engineering/code-review"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What is the minimum number of reviewers required to merge a regular PR?"
+    ]
+  },
+  {
+    "id": "q23",
+    "question": "How much is the weekly on-call stipend for the primary engineer?",
+    "reference_answer": "$300 per week of primary on-call.",
+    "source_doc_ids": [
+      "engineering/on-call"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What do engineers get paid for a week as primary on-call?"
+    ]
+  },
+  {
+    "id": "q24",
+    "question": "How long is the previous API version supported after a new major version ships?",
+    "reference_answer": "12 months.",
+    "source_doc_ids": [
+      "engineering/api-versioning"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "For how long does Acme keep supporting the old API major version?"
+    ]
+  },
+  {
+    "id": "q25",
+    "question": "What are the limits of the Widget Pro Free plan?",
+    "reference_answer": "1 dashboard and up to 10,000 events per month.",
+    "source_doc_ids": [
+      "product/widget-pro-plans"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How many dashboards and events does the free Widget Pro tier allow?"
+    ]
+  },
+  {
+    "id": "q26",
+    "question": "How much does the Widget Pro Team plan cost?",
+    "reference_answer": "$49 per user per month, with a 20% discount for annual billing.",
+    "source_doc_ids": [
+      "product/widget-pro-plans"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What's the per-user monthly price of Widget Pro Team?"
+    ]
+  },
+  {
+    "id": "q27",
+    "question": "How long is a Widget Pro password reset link valid?",
+    "reference_answer": "24 hours, and it can be used once.",
+    "source_doc_ids": [
+      "product/widget-pro-password-reset"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "For how many hours does the Widget Pro reset email link work?"
+    ]
+  },
+  {
+    "id": "q28",
+    "question": "Which Widget Pro role can delete a workspace?",
+    "reference_answer": "Only the Owner can delete a workspace (and change billing).",
+    "source_doc_ids": [
+      "product/widget-pro-roles"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "Who is allowed to delete a Widget Pro workspace?"
+    ]
+  },
+  {
+    "id": "q29",
+    "question": "Which Python versions does the Gizmo SDK support?",
+    "reference_answer": "Python 3.9 through 3.12.",
+    "source_doc_ids": [
+      "product/gizmo-sdk"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What Python releases are compatible with acme-gizmo?"
+    ]
+  },
+  {
+    "id": "q30",
+    "question": "What is the Gizmo API rate limit on the Pro tier?",
+    "reference_answer": "10,000 requests per minute per API key.",
+    "source_doc_ids": [
+      "product/gizmo-rate-limits"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How many requests per minute can a Pro customer send to the Gizmo API?"
+    ]
+  },
+  {
+    "id": "q31",
+    "question": "How long is raw event data retained on the Enterprise plan?",
+    "reference_answer": "25 months.",
+    "source_doc_ids": [
+      "product/data-retention"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How many months of raw events does Widget Pro keep for Enterprise customers?"
+    ]
+  },
+  {
+    "id": "q32",
+    "question": "What is the uptime SLA for the Enterprise plan?",
+    "reference_answer": "99.95% monthly uptime.",
+    "source_doc_ids": [
+      "customer/sla"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What availability does Acme guarantee to Enterprise customers?"
+    ]
+  },
+  {
+    "id": "q33",
+    "question": "Who must approve a purchase over $50,000?",
+    "reference_answer": "The cost center owner, the department VP and the CFO.",
+    "source_doc_ids": [
+      "finance/purchase-approvals"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "Which approvals are needed for purchases above 50,000 dollars?"
+    ]
+  },
+  {
+    "id": "q34",
+    "question": "What are Acme's standard vendor payment terms?",
+    "reference_answer": "Net 45 days from the invoice date (net 15 for registered small businesses).",
+    "source_doc_ids": [
+      "finance/invoices"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How many days does Acme take to pay a vendor invoice by default?"
+    ]
+  },
+  {
+    "id": "q35",
+    "question": "How far in advance must visitors be registered?",
+    "reference_answer": "At least 24 hours before arrival, by their host.",
+    "source_doc_ids": [
+      "facilities/office-access"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How early does a host need to register a visitor in the system?"
+    ]
+  },
+  {
+    "id": "q36",
+    "question": "When do on-call rotations start?",
+    "reference_answer": "On Monday at 10:00 local time, weekly.",
+    "source_doc_ids": [
+      "engineering/on-call"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "At what time and day does a new on-call week begin?"
+    ]
+  },
+  {
+    "id": "q37",
+    "question": "Where do I pick up my laptop on my first day?",
+    "reference_answer": "From the IT desk on the 2nd floor of the head office (remote hires get it by courier).",
+    "source_doc_ids": [
+      "handbook/onboarding"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "Where is my work laptop collected on day one?"
+    ]
+  },
+  {
+    "id": "q38",
+    "question": "How long does a non-catalog software security review take?",
+    "reference_answer": "Up to 10 business days.",
+    "source_doc_ids": [
+      "it/software-requests"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "How many business days does the security review take for software not in the catalog?"
+    ]
+  },
+  {
+    "id": "q39",
+    "question": "How do I reset my Widget Pro password if my company uses SSO with Okta?",
+    "reference_answer": "SSO users reset their password through their identity provider (e.g. Okta), not Widget Pro; Widget Pro stores no password for them and the 24-hour link rule does not apply.",
+    "source_doc_ids": [
+      "product/widget-pro-password-reset"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "My workspace logs in through Okta single sign-on - how do I change my Widget Pro password?"
+    ]
+  },
+  {
+    "id": "q40",
+    "question": "What happens if I exceed the Gizmo API rate limit?",
+    "reference_answer": "The API returns HTTP 429 with a Retry-After header; the SDK retries 3 times with exponential backoff before raising RateLimitError.",
+    "source_doc_ids": [
+      "product/gizmo-rate-limits"
+    ],
+    "expected_route": "simple",
+    "paraphrases": [
+      "What does the Gizmo API do when I send too many requests?"
+    ]
+  },
+  {
+    "id": "q41",
+    "question": "Compare the refund policies for US and EU customers.",
+    "reference_answer": "US: full refund within 14 days; annual plans after that get a prorated refund minus a 10% fee; refunds within 7 business days. EU: full refund within 30 days (beyond the 14-day statutory withdrawal right); annual plans after 30 days get a prorated refund with no fee; refunds within 14 calendar days.",
+    "source_doc_ids": [
+      "customer/refund-policy-us",
+      "customer/refund-policy-eu"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "How do refund rules differ between American and European customers?"
+    ]
+  },
+  {
+    "id": "q42",
+    "question": "What is the difference between what an Admin and an Owner can do in Widget Pro?",
+    "reference_answer": "Admins can invite and remove users and configure integrations; only the Owner can delete the workspace or change billing, and there is exactly one Owner.",
+    "source_doc_ids": [
+      "product/widget-pro-roles"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Explain how the Admin role differs from the Owner role in Widget Pro."
+    ]
+  },
+  {
+    "id": "q43",
+    "question": "Why does Acme not allow SMS codes for MFA, and what should engineers with production access use instead?",
+    "reference_answer": "SMS is not allowed because of SIM-swap risk; engineers with production access must use a hardware security key (YubiKey), and IT provides two.",
+    "source_doc_ids": [
+      "it/mfa"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Explain why SMS MFA is banned and which factor production engineers must use."
+    ]
+  },
+  {
+    "id": "q44",
+    "question": "If I lose my laptop and it never reconnects to MDM, what happens and what should I do?",
+    "reference_answer": "Report it to security@acme.example within 1 hour; the laptop is remotely wiped automatically if it cannot reach MDM for 30 consecutive days.",
+    "source_doc_ids": [
+      "it/laptop-security",
+      "security/incident-reporting"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "My laptop was lost and won't check in with device management - what are my obligations and what happens to the device?"
+    ]
+  },
+  {
+    "id": "q45",
+    "question": "Walk me through what happens during a SEV1 incident, from paging to the postmortem.",
+    "reference_answer": "PagerDuty pages the on-call engineer, who becomes incident commander, opens a Zoom bridge and posts updates in #incident every 30 minutes; customer updates are written by the support lead and approved by an Engineering Director; a blameless postmortem is due within 5 business days and SEV1 action items must be completed within 30 days.",
+    "source_doc_ids": [
+      "engineering/incident-response",
+      "engineering/postmortems"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Explain the end-to-end SEV1 incident process including communication and follow-up."
+    ]
+  },
+  {
+    "id": "q46",
+    "question": "I'm going on a 5-day international business trip. What are my meal and hotel limits and when do I need to file expenses?",
+    "reference_answer": "Meals up to $120 per day; hotels up to $250 per night (or $350 in high-cost cities); file expenses in Expensify within 30 days of the trip ending.",
+    "source_doc_ids": [
+      "handbook/travel-expenses"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "For an international trip, what can I spend on food and hotels and what's the expense filing deadline?"
+    ]
+  },
+  {
+    "id": "q47",
+    "question": "Compare sick leave for salaried and hourly employees.",
+    "reference_answer": "Salaried employees have unlimited sick time; hourly employees get 10 paid sick days per year that don't roll over. Both must report by 10:00 a.m. in Workday, and absences over 5 days need a doctor's note.",
+    "source_doc_ids": [
+      "handbook/sick-leave"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "How does sick leave differ between salaried staff and hourly workers?"
+    ]
+  },
+  {
+    "id": "q48",
+    "question": "Should I choose the Team or Enterprise plan if I need SSO and an uptime guarantee?",
+    "reference_answer": "Enterprise: SSO, audit logs and the 99.95% uptime SLA are only on the Enterprise plan; Team has no SSO or SLA.",
+    "source_doc_ids": [
+      "product/widget-pro-plans",
+      "customer/sla"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Which Widget Pro plan do I need for single sign-on plus an SLA, and why?"
+    ]
+  },
+  {
+    "id": "q49",
+    "question": "How does the canary deployment work and when is a rollback triggered?",
+    "reference_answer": "Traffic goes to 5% for 15 minutes, then 50% for 15 minutes, then 100%; a rollback is automatic if the error rate rises more than 2 percentage points above baseline during a canary stage.",
+    "source_doc_ids": [
+      "engineering/deployment"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Explain Acme's canary release stages and the automatic rollback condition."
+    ]
+  },
+  {
+    "id": "q50",
+    "question": "What are the differences between the Free, Team and Enterprise support tiers?",
+    "reference_answer": "Free: community forum only. Team: email support with first response within 1 business day. Enterprise: 24/7 support with 1-hour response for P1, a named customer success manager and phone support.",
+    "source_doc_ids": [
+      "customer/support-tiers"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Summarize how customer support differs across the three Widget Pro plans."
+    ]
+  },
+  {
+    "id": "q51",
+    "question": "If our Enterprise uptime last month was 98.5%, what service credit can we claim and by when?",
+    "reference_answer": "A 25% service credit (uptime below 99.0%), requested within 30 days of the end of the affected month.",
+    "source_doc_ids": [
+      "customer/sla"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Our uptime dropped to 98.5% last month on Enterprise - how much credit do we get and what's the claim deadline?"
+    ]
+  },
+  {
+    "id": "q52",
+    "question": "How do approval requirements change as purchase amounts increase?",
+    "reference_answer": "Up to $5,000: cost center owner; $5,000-$50,000: plus department VP; over $50,000: plus CFO. Software always needs a security review, and splitting purchases to avoid thresholds is prohibited.",
+    "source_doc_ids": [
+      "finance/purchase-approvals"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Explain the purchase approval chain at each spending threshold."
+    ]
+  },
+  {
+    "id": "q53",
+    "question": "What should I do if I clicked a phishing link and entered my password?",
+    "reference_answer": "Report it immediately in #security-help and reset your password at password.acme.example; reporting quickly is never punished.",
+    "source_doc_ids": [
+      "security/phishing"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "I fell for a phishing email and typed my credentials - what are the steps now?"
+    ]
+  },
+  {
+    "id": "q54",
+    "question": "Why are postmortems blameless and what must every postmortem contain?",
+    "reference_answer": "They focus on systems and processes rather than individuals; each includes a timeline, customer impact, root cause, contributing factors and action items with owners and due dates tracked in Jira.",
+    "source_doc_ids": [
+      "engineering/postmortems"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Explain the blameless postmortem approach and the required sections of a postmortem."
+    ]
+  },
+  {
+    "id": "q55",
+    "question": "Compare data retention for Widget Pro Team and Enterprise customers and explain what happens when a workspace is deleted.",
+    "reference_answer": "Raw events are kept 13 months on Team and 25 months on Enterprise; when a workspace is deleted all data is deleted within 30 days and backups are purged within a further 35 days.",
+    "source_doc_ids": [
+      "product/data-retention"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "How long is data kept on Team versus Enterprise, and what is the deletion timeline for a removed workspace?"
+    ]
+  },
+  {
+    "id": "q56",
+    "question": "What is the process and timeline for onboarding a new vendor that will handle customer PII?",
+    "reference_answer": "Customer PII is CONFIDENTIAL, so the vendor needs a full security review (questionnaire via the vendor risk portal, up to 15 business days) before contract signature, and must hold SOC 2 Type II or ISO 27001.",
+    "source_doc_ids": [
+      "security/vendor-security",
+      "security/data-classification"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "We want to sign a vendor that processes customer personal data - what review is required and how long does it take?"
+    ]
+  },
+  {
+    "id": "q57",
+    "question": "How do overtime rules differ between salaried and hourly employees?",
+    "reference_answer": "Salaried employees get no overtime pay; hourly employees are paid 1.5x beyond 40 hours a week and 2x on public holidays, with overtime pre-approved in Workday.",
+    "source_doc_ids": [
+      "handbook/working-hours"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Explain how overtime pay works for hourly versus salaried staff."
+    ]
+  },
+  {
+    "id": "q58",
+    "question": "If I leave Acme 8 months after the company paid $1,200 for my certification, do I owe anything?",
+    "reference_answer": "Yes: because it cost more than $1,000 and you left within 12 months, you must repay 50% ($600).",
+    "source_doc_ids": [
+      "handbook/learning-budget"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "The company covered a $1,200 certification and I'm quitting after eight months - do I have to pay any of it back?"
+    ]
+  },
+  {
+    "id": "q59",
+    "question": "How does access change when an employee moves teams versus when they leave the company?",
+    "reference_answer": "On a team change, old-role access is removed after 14 days; on leaving, all access is revoked on the last working day by an automated Workday trigger.",
+    "source_doc_ids": [
+      "security/access-reviews"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Explain what happens to system access on a team transfer compared with an employee departure."
+    ]
+  },
+  {
+    "id": "q60",
+    "question": "What should a returning parent know about leave eligibility, timing and their return to work?",
+    "reference_answer": "Eligible after 6 months of employment; leave must be taken within 12 months in at most 2 blocks, requested 8 weeks ahead in Workday; on return, a 4-day week at full pay for the first 4 weeks.",
+    "source_doc_ids": [
+      "handbook/parental-leave"
+    ],
+    "expected_route": "complex",
+    "paraphrases": [
+      "Summarize parental leave eligibility, how it can be split, and the return-to-work arrangement."
+    ]
+  }
+]

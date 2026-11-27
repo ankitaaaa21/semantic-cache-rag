@@ -1,0 +1,63 @@
+# One-command stack: Qdrant + Ollama + API + dashboard.
+#   docker compose up -d --build
+# First start pulls the two Ollama models (several GB) - watch: docker compose logs -f ollama-pull
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    ports: ["6333:6333"]
+    volumes: [qdrant_data:/qdrant/storage]
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    ports: ["11434:11434"]
+    volumes: [ollama_data:/root/.ollama]
+    restart: unless-stopped
+
+  ollama-pull:
+    image: ollama/ollama:latest
+    depends_on: [ollama]
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["/bin/sh", "-c", "ollama pull qwen2.5:1.5b && ollama pull qwen2.5:3b"]
+    restart: "no"
+
+  api:
+    build: .
+    env_file: [.env.example]
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      OLLAMA_API_BASE: http://ollama:11434
+      DATABASE_PATH: /app/local_data/app.db
+      AUTO_INGEST: "true"
+    depends_on:
+      qdrant: {condition: service_started}
+      ollama-pull: {condition: service_completed_successfully}
+    ports: ["8000:8000"]
+    volumes:
+      - app_state:/app/local_data
+      - ./reports:/app/reports
+      - hf_cache:/app/.cache
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  dashboard:
+    build: .
+    env_file: [.env.example]
+    environment:
+      DATABASE_PATH: /app/local_data/app.db
+    command: ["streamlit", "run", "rag_platform/dashboard/app.py", "--server.port", "8501", "--server.address", "0.0.0.0", "--server.headless", "true"]
+    depends_on: [api]
+    ports: ["8501:8501"]
+    volumes: [app_state:/app/local_data]
+    restart: unless-stopped
+
+volumes:
+  qdrant_data:
+  ollama_data:
+  app_state:
+  hf_cache:
